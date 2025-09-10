@@ -7,15 +7,15 @@
 
     <groupId>com.hams</groupId>
     <artifactId>HAMS</artifactId>
-    <version>1.O-SNAPSHOT</version>
+    <version>1.0-SNAPSHOT</version>
    
-    <packeging>war</packeging>  
+    <packaging>war</packaging>  
 
     <name>Healthcare Appointment Management System</name>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source> 
-             <maven.compiler.target>18</maven.compilr.target>
+        <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -32,11 +32,11 @@
             <groupId>jakarta.servlet.jsp</groupId>
             <artifactId>jakarta.servlet.jsp-api</artifactId>
             <version>3.1.1</version>
-    </dependencyy>
+    </dependency>
     </dependencies>
 
     <build>
-        <finalName>HAMS</finlName>
+        <finalName>HAMS</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -45,9 +45,9 @@
                 <configuration>
                     <source>21</source>
                    
-                    <target>21</sarget>
+                    <target>21</target>
                 </configuration>
             </plugin>
         </plugins>
-    <build>
+    </build>
 </project>
